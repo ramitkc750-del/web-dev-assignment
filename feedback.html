@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="feedback.html">Feedback</a>
+    </p>
+
+    <h1>Feedback Form</h1>
+
+    <form action="#" method="get">
+
+        <label for="full-name">Full Name</label><br>
+        <input type="text" id="full-name" name="full-name"
+            placeholder="Enter your full name" minlength="2" maxlength="60" required>
+        <br><br>
+
+        <label for="email">Email Address</label><br>
+        <input type="email" id="email" name="email"
+            placeholder="you@example.com" required>
+        <br><br>
+
+        <p>Rating</p>
+        <input type="radio" id="very-satisfied" name="rating" value="very-satisfied" required>
+        <label for="very-satisfied">Very Satisfied</label><br>
+
+        <input type="radio" id="satisfied" name="rating" value="satisfied">
+        <label for="satisfied">Satisfied</label><br>
+
+        <input type="radio" id="neutral" name="rating" value="neutral">
+        <label for="neutral">Neutral</label><br>
+
+        <input type="radio" id="unsatisfied" name="rating" value="unsatisfied">
+        <label for="unsatisfied">Unsatisfied</label>
+        <br><br>
+
+        <p>Interests</p>
+        <input type="checkbox" id="web-development" name="interests" value="web-development">
+        <label for="web-development">Web Development</label><br>
+
+        <input type="checkbox" id="mobile-development" name="interests" value="mobile-development">
+        <label for="mobile-development">Mobile Development</label><br>
+
+        <input type="checkbox" id="ai-ml" name="interests" value="ai-machine-learning">
+        <label for="ai-ml">AI &amp; Machine Learning</label>
+        <br><br>
+
+        <label for="country">Country</label><br>
+        <select id="country" name="country" required>
+            <option value="" selected disabled>Select your country</option>
+            <option value="nepal">Nepal</option>
+            <option value="india">India</option>
+            <option value="united-states">United States</option>
+        </select>
+        <br><br>
+
+        <label for="feedback">Write your feedback here</label><br>
+        <textarea id="feedback" name="feedback" rows="5"
+            placeholder="Write your feedback here" minlength="10" maxlength="500" required></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>

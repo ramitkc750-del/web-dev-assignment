@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color: #222222;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #1f6feb;
+}
+
+a {
+    margin-right: 10px;
+}
+
+input,
+select,
+textarea {
+    padding: 5px;
+}
+
+button {
+    padding: 8px 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
